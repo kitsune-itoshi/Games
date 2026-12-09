@@ -1,0 +1,762 @@
+Modules list:
+-------------
+header.o:
+    HEADER            Offs=000000  Size=000010  Align=00001  Fill=0000
+    CHARS             Offs=000000  Size=010000  Align=00001  Fill=0000
+kernel.o:
+    CODE              Offs=000000  Size=0006C7  Align=00001  Fill=0000
+    BSS               Offs=000000  Size=0001FD  Align=00001  Fill=0000
+    ZEROPAGE          Offs=000000  Size=00007D  Align=00001  Fill=0000
+    OAMBUF            Offs=000000  Size=000100  Align=00001  Fill=0000
+    VECTORS           Offs=000000  Size=000006  Align=00001  Fill=0000
+audio.o:
+    FIXED14           Offs=000000  Size=000397  Align=00001  Fill=0000
+music_data.o:
+    BANK9             Offs=000000  Size=0006CF  Align=00001  Fill=0000
+title.o:
+    BANK0             Offs=000000  Size=000AC1  Align=00001  Fill=0000
+overworld.o:
+    BANK1             Offs=000000  Size=0007EB  Align=00001  Fill=0000
+dungeon.o:
+    BANK2             Offs=000000  Size=00145E  Align=00001  Fill=0000
+temple_ending.o:
+    BANK3             Offs=000000  Size=000DA1  Align=00001  Fill=0000
+dungeon1.o:
+    BANK4             Offs=000000  Size=0009E4  Align=00001  Fill=0000
+dungeon2.o:
+    BANK5             Offs=000000  Size=0009E4  Align=00001  Fill=0000
+dungeon3.o:
+    BANK6             Offs=000000  Size=0009E4  Align=00001  Fill=0000
+dungeon4.o:
+    BANK7             Offs=000000  Size=0009E4  Align=00001  Fill=0000
+dungeon5.o:
+    BANK8             Offs=000000  Size=0009E4  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+CHARS                 000000  00FFFF  010000  00001
+HEADER                000000  00000F  000010  00001
+ZEROPAGE              000000  00007C  00007D  00001
+OAMBUF                000200  0002FF  000100  00001
+BSS                   000300  0004FC  0001FD  00001
+BANK0                 008000  008AC0  000AC1  00001
+BANK1                 008000  0087EA  0007EB  00001
+BANK2                 008000  00945D  00145E  00001
+BANK3                 008000  008DA0  000DA1  00001
+BANK4                 00A000  00A9E3  0009E4  00001
+BANK5                 00A000  00A9E3  0009E4  00001
+BANK6                 00A000  00A9E3  0009E4  00001
+BANK7                 00A000  00A9E3  0009E4  00001
+BANK8                 00A000  00A9E3  0009E4  00001
+BANK9                 00A000  00A6CE  0006CF  00001
+FIXED14               00C000  00C396  000397  00001
+CODE                  00E000  00E6C6  0006C7  00001
+VECTORS               00FFFA  00FFFF  000006  00001
+
+
+Exports list by name:
+---------------------
+ascii_to_tile             00E687 RLA    audio_init                00C000 RLA    
+audio_play_sfx            00C0CD RLA    audio_play_song           00C026 RLA    
+audio_tick                00C145 RLA    banner_timer              000051 RLZ    
+boss_active               00004C RLZ    boss_dead                 00004F RLZ    
+boss_hp                   00004D RLZ    boss_max_hp               00004E RLZ    
+chk_room_id               000049 RLZ    chk_x                     00004A RLZ    
+chk_y                     00004B RLZ    clear_nt                  00E31A RLA    
+code_buf                  0004E3 RLA    code_cursor               000058 RLZ    
+code_entry_init           0086CD RLA    code_entry_update         0087B2 RLA    
+code_len                  000059 RLZ    code_return_state         00005A RLZ    
+code_shake                00005B RLZ    cur_dungeon               000033 RLZ    
+cur_song                  00005C RLZ    draw_box_ppu              00E3F3 RLA    
+draw_kitsune_hud_ppu      00E468 RLA    draw_str_nt_xy            00E379 RLA    
+drop_active               0004D9 RLA    drop_timer                0004E1 RLA    
+drop_type                 0004DB RLA    drop_x                    0004DD RLA    
+drop_y                    0004DF RLA    dung_scrolls_got          000034 RLZ    
+dungeon_init              008000 RLA    dungeon_update            0083DB RLA    
+dungeons_cleared          00002E RLZ    en_facing                 0004A6 RLA    
+en_hp                     000494 RLA    en_hurt                   0004AC RLA    
+en_state                  00049A RLA    en_timer                  0004A0 RLA    
+en_type                   000476 RLA    en_vx                     000488 RLA    
+en_vy                     00048E RLA    en_x                      00047C RLA    
+en_y                      000482 RLA    end_char_x                0004F2 RLA    
+end_kitsune_x             0004F3 RLA    end_scene                 0004EF RLA    
+end_step                  0004F0 RLA    ending_init               008644 RLA    
+ending_update             0088CC RLA    enter_state               00E0EF RLA    
+ep_active                 0004C1 RLA    ep_timer                  0004D5 RLA    
+ep_vx                     0004CD RLA    ep_x                      0004C5 RLA    
+ep_y                      0004C9 RLA    fb_active                 0004B2 RLA    
+fb_timer                  0004BE RLA    fb_vx                     0004BB RLA    
+fb_x                      0004B5 RLA    fb_y                      0004B8 RLA    
+frame_lo                  000001 RLZ    game_state                00002A RLZ    
+has_sword                 00002F RLZ    hud_bg0_chr               00000F RLZ    
+hud_bg1_chr               000010 RLZ    hud_dirty                 000050 RLZ    
+irq_enable_flag           000008 RLZ    irq_split_line            000009 RLZ    
+joy_curr                  000014 RLZ    joy_press                 000016 RLZ    
+load_palette              00E354 RLA    mmc3_sel_shadow           00000A RLZ    
+mus_duty0                 000078 RLZ    mus_duty1                 000079 RLZ    
+mus_note0                 000075 RLZ    mus_note1                 000076 RLZ    
+mus_note2                 000077 RLZ    mus_paused                00007C RLZ    
+mus_ptr0                  000067 RLZ    mus_ptr1                  000069 RLZ    
+mus_ptr2                  00006B RLZ    mus_ptr3                  00006D RLZ    
+mus_speed                 000065 RLZ    mus_tick                  000066 RLZ    
+mus_vol0                  000073 RLZ    mus_vol1                  000074 RLZ    
+mus_wait0                 00006F RLZ    mus_wait1                 000070 RLZ    
+mus_wait2                 000071 RLZ    mus_wait3                 000072 RLZ    
+next_rng                  00E5FF RLA    note_period_hi            00A049 RLA    
+note_period_lo            00A000 RLA    overworld_init            00827F RLA    
+overworld_update          008333 RLA    ow_msg_timer              000055 RLZ    
+ow_pulse_idx              000057 RLZ    ow_teleport_timer         000056 RLZ    
+ow_x                      000053 RLZ    ow_y                      000054 RLZ    
+pal_buf                   0003A0 RLA    pal_dirty                 000013 RLZ    
+pl_anim_timer             000045 RLZ    pl_atk_timer              000043 RLZ    
+pl_cast_timer             000044 RLZ    pl_facing                 00003B RLZ    
+pl_hp                     00003E RLZ    pl_invuln                 000042 RLZ    
+pl_jump_hold              000047 RLZ    pl_max_hp                 00003F RLZ    
+pl_max_mp                 000041 RLZ    pl_mp                     000040 RLZ    
+pl_on_ground              00003C RLZ    pl_on_ladder              00003D RLZ    
+pl_vx                     000039 RLZ    pl_vy                     00003A RLZ    
+pl_x                      000035 RLZ    pl_x_sub                  000036 RLZ    
+pl_y                      000037 RLZ    pl_y_sub                  000038 RLZ    
+ppu_off                   00E233 RLA    ppu_on                    00E245 RLA    
+prg1_bank                 00000C RLZ    ptr0                      000018 RLZ    
+ptr1                      00001A RLZ    ptr2                      00001C RLZ    
+push_oam                  00E2F9 RLA    queue_str_xy              00E39F RLA    
+room_exit_d               000473 RLA    room_exit_l               000470 RLA    
+room_exit_r               000471 RLA    room_exit_u               000472 RLA    
+room_flags                000475 RLA    room_grid                 0003C0 RLA    
+room_id                   000048 RLZ    row_nt_hi                 00E649 RLA    
+row_nt_lo                 00E62B RLA    scroll_nt                 000007 RLZ    
+scroll_x                  000005 RLZ    scroll_y                  000006 RLZ    
+scrolls_mask_hi           000032 RLZ    scrolls_mask_lo           000031 RLZ    
+scrolls_total             000030 RLZ    set_chr_r0                00E26B RLA    
+set_chr_r1                00E27A RLA    set_chr_r2                00E289 RLA    
+set_chr_r3                00E296 RLA    set_chr_r4                00E2A3 RLA    
+set_chr_r5                00E2B0 RLA    set_prg1                  00E25C RLA    
+sfx_active_noi            00005E RLZ    sfx_active_sq1            00005D RLZ    
+sfx_ptr_noi               000061 RLZ    sfx_ptr_sq1               00005F RLZ    
+sfx_table_hi              00A5F4 RLA    sfx_table_lo              00A5E6 RLA    
+sfx_timer_noi             000064 RLZ    sfx_timer_sq1             000063 RLZ    
+song_table_hi             00A09A RLA    song_table_lo             00A092 RLA    
+state_timer               00002C RLZ    state_timer_hi            00002D RLZ    
+sub_state                 00002B RLZ    temple_init               0082C0 RLA    
+temple_update             0085E9 RLA    title_flash               0004FB RLA    
+title_init                0082C0 RLA    title_menu_sel            0004FC RLA    
+title_reveal_row          0004FA RLA    title_split_step          0004F9 RLA    
+title_sword_y             0004F8 RLA    title_update              008389 RLA    
+tmp0                      000020 RLZ    tmp1                      000021 RLZ    
+tmp2                      000022 RLZ    tmp3                      000023 RLZ    
+tmp4                      000024 RLZ    tmp5                      000025 RLZ    
+tmp6                      000026 RLZ    tmp7                      000027 RLZ    
+update_kitsune_hud_vram   00E4D2 RLA    vram_buf                  000300 RLA    
+vram_len                  000012 RLZ    
+
+
+Exports list by value:
+----------------------
+frame_lo                  000001 RLZ    scroll_x                  000005 RLZ    
+scroll_y                  000006 RLZ    scroll_nt                 000007 RLZ    
+irq_enable_flag           000008 RLZ    irq_split_line            000009 RLZ    
+mmc3_sel_shadow           00000A RLZ    prg1_bank                 00000C RLZ    
+hud_bg0_chr               00000F RLZ    hud_bg1_chr               000010 RLZ    
+vram_len                  000012 RLZ    pal_dirty                 000013 RLZ    
+joy_curr                  000014 RLZ    joy_press                 000016 RLZ    
+ptr0                      000018 RLZ    ptr1                      00001A RLZ    
+ptr2                      00001C RLZ    tmp0                      000020 RLZ    
+tmp1                      000021 RLZ    tmp2                      000022 RLZ    
+tmp3                      000023 RLZ    tmp4                      000024 RLZ    
+tmp5                      000025 RLZ    tmp6                      000026 RLZ    
+tmp7                      000027 RLZ    game_state                00002A RLZ    
+sub_state                 00002B RLZ    state_timer               00002C RLZ    
+state_timer_hi            00002D RLZ    dungeons_cleared          00002E RLZ    
+has_sword                 00002F RLZ    scrolls_total             000030 RLZ    
+scrolls_mask_lo           000031 RLZ    scrolls_mask_hi           000032 RLZ    
+cur_dungeon               000033 RLZ    dung_scrolls_got          000034 RLZ    
+pl_x                      000035 RLZ    pl_x_sub                  000036 RLZ    
+pl_y                      000037 RLZ    pl_y_sub                  000038 RLZ    
+pl_vx                     000039 RLZ    pl_vy                     00003A RLZ    
+pl_facing                 00003B RLZ    pl_on_ground              00003C RLZ    
+pl_on_ladder              00003D RLZ    pl_hp                     00003E RLZ    
+pl_max_hp                 00003F RLZ    pl_mp                     000040 RLZ    
+pl_max_mp                 000041 RLZ    pl_invuln                 000042 RLZ    
+pl_atk_timer              000043 RLZ    pl_cast_timer             000044 RLZ    
+pl_anim_timer             000045 RLZ    pl_jump_hold              000047 RLZ    
+room_id                   000048 RLZ    chk_room_id               000049 RLZ    
+chk_x                     00004A RLZ    chk_y                     00004B RLZ    
+boss_active               00004C RLZ    boss_hp                   00004D RLZ    
+boss_max_hp               00004E RLZ    boss_dead                 00004F RLZ    
+hud_dirty                 000050 RLZ    banner_timer              000051 RLZ    
+ow_x                      000053 RLZ    ow_y                      000054 RLZ    
+ow_msg_timer              000055 RLZ    ow_teleport_timer         000056 RLZ    
+ow_pulse_idx              000057 RLZ    code_cursor               000058 RLZ    
+code_len                  000059 RLZ    code_return_state         00005A RLZ    
+code_shake                00005B RLZ    cur_song                  00005C RLZ    
+sfx_active_sq1            00005D RLZ    sfx_active_noi            00005E RLZ    
+sfx_ptr_sq1               00005F RLZ    sfx_ptr_noi               000061 RLZ    
+sfx_timer_sq1             000063 RLZ    sfx_timer_noi             000064 RLZ    
+mus_speed                 000065 RLZ    mus_tick                  000066 RLZ    
+mus_ptr0                  000067 RLZ    mus_ptr1                  000069 RLZ    
+mus_ptr2                  00006B RLZ    mus_ptr3                  00006D RLZ    
+mus_wait0                 00006F RLZ    mus_wait1                 000070 RLZ    
+mus_wait2                 000071 RLZ    mus_wait3                 000072 RLZ    
+mus_vol0                  000073 RLZ    mus_vol1                  000074 RLZ    
+mus_note0                 000075 RLZ    mus_note1                 000076 RLZ    
+mus_note2                 000077 RLZ    mus_duty0                 000078 RLZ    
+mus_duty1                 000079 RLZ    mus_paused                00007C RLZ    
+vram_buf                  000300 RLA    pal_buf                   0003A0 RLA    
+room_grid                 0003C0 RLA    room_exit_l               000470 RLA    
+room_exit_r               000471 RLA    room_exit_u               000472 RLA    
+room_exit_d               000473 RLA    room_flags                000475 RLA    
+en_type                   000476 RLA    en_x                      00047C RLA    
+en_y                      000482 RLA    en_vx                     000488 RLA    
+en_vy                     00048E RLA    en_hp                     000494 RLA    
+en_state                  00049A RLA    en_timer                  0004A0 RLA    
+en_facing                 0004A6 RLA    en_hurt                   0004AC RLA    
+fb_active                 0004B2 RLA    fb_x                      0004B5 RLA    
+fb_y                      0004B8 RLA    fb_vx                     0004BB RLA    
+fb_timer                  0004BE RLA    ep_active                 0004C1 RLA    
+ep_x                      0004C5 RLA    ep_y                      0004C9 RLA    
+ep_vx                     0004CD RLA    ep_timer                  0004D5 RLA    
+drop_active               0004D9 RLA    drop_type                 0004DB RLA    
+drop_x                    0004DD RLA    drop_y                    0004DF RLA    
+drop_timer                0004E1 RLA    code_buf                  0004E3 RLA    
+end_scene                 0004EF RLA    end_step                  0004F0 RLA    
+end_char_x                0004F2 RLA    end_kitsune_x             0004F3 RLA    
+title_sword_y             0004F8 RLA    title_split_step          0004F9 RLA    
+title_reveal_row          0004FA RLA    title_flash               0004FB RLA    
+title_menu_sel            0004FC RLA    dungeon_init              008000 RLA    
+overworld_init            00827F RLA    title_init                0082C0 RLA    
+temple_init               0082C0 RLA    overworld_update          008333 RLA    
+title_update              008389 RLA    dungeon_update            0083DB RLA    
+temple_update             0085E9 RLA    ending_init               008644 RLA    
+code_entry_init           0086CD RLA    code_entry_update         0087B2 RLA    
+ending_update             0088CC RLA    note_period_lo            00A000 RLA    
+note_period_hi            00A049 RLA    song_table_lo             00A092 RLA    
+song_table_hi             00A09A RLA    sfx_table_lo              00A5E6 RLA    
+sfx_table_hi              00A5F4 RLA    audio_init                00C000 RLA    
+audio_play_song           00C026 RLA    audio_play_sfx            00C0CD RLA    
+audio_tick                00C145 RLA    enter_state               00E0EF RLA    
+ppu_off                   00E233 RLA    ppu_on                    00E245 RLA    
+set_prg1                  00E25C RLA    set_chr_r0                00E26B RLA    
+set_chr_r1                00E27A RLA    set_chr_r2                00E289 RLA    
+set_chr_r3                00E296 RLA    set_chr_r4                00E2A3 RLA    
+set_chr_r5                00E2B0 RLA    push_oam                  00E2F9 RLA    
+clear_nt                  00E31A RLA    load_palette              00E354 RLA    
+draw_str_nt_xy            00E379 RLA    queue_str_xy              00E39F RLA    
+draw_box_ppu              00E3F3 RLA    draw_kitsune_hud_ppu      00E468 RLA    
+update_kitsune_hud_vram   00E4D2 RLA    next_rng                  00E5FF RLA    
+row_nt_lo                 00E62B RLA    row_nt_hi                 00E649 RLA    
+ascii_to_tile             00E687 RLA    
+
+
+Imports list:
+-------------
+ascii_to_tile (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:12
+audio_init (audio.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:14
+audio_play_sfx (audio.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:12
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:14
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:12
+audio_play_song (audio.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:12
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:14
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:12
+audio_tick (audio.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:14
+banner_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:114
+boss_active (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:109
+boss_dead (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:112
+boss_hp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:110
+boss_max_hp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:111
+chk_room_id (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:106
+chk_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:107
+chk_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:108
+clear_nt (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:9
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:10
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:9
+code_buf (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:201
+code_cursor (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:123
+code_entry_init (title.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:10
+code_entry_update (title.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:10
+code_len (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:124
+code_return_state (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:125
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:125
+code_shake (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:126
+cur_dungeon (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:80
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:80
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:80
+cur_song (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:129
+draw_box_ppu (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:11
+draw_kitsune_hud_ppu (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:12
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:13
+draw_str_nt_xy (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:11
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:12
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:13
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:11
+drop_active (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:195
+drop_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:199
+drop_type (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:196
+drop_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:197
+drop_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:198
+dung_scrolls_got (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:81
+dungeon_init (dungeon.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:12
+dungeon_update (dungeon.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:12
+dungeons_cleared (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:75
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:75
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:75
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:75
+en_facing (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:179
+en_hp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:176
+en_hurt (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:180
+en_state (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:177
+en_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:178
+en_type (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:171
+en_vx (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:174
+en_vy (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:175
+en_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:172
+en_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:173
+end_char_x (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:206
+end_kitsune_x (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:207
+end_scene (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:203
+end_step (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:204
+ending_init (temple_ending.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:13
+ending_update (temple_ending.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:13
+enter_state (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:12
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:14
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:11
+ep_active (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:188
+ep_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:193
+ep_vx (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:191
+ep_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:189
+ep_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:190
+fb_active (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:182
+fb_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:186
+fb_vx (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:185
+fb_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:183
+fb_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:184
+frame_lo (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:27
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:27
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:27
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:27
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:27
+game_state (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:70
+has_sword (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:76
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:76
+hud_bg0_chr (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:41
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:41
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:41
+hud_bg1_chr (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:42
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:42
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:42
+hud_dirty (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:113
+irq_enable_flag (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:34
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:34
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:34
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:34
+irq_split_line (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:35
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:35
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:35
+joy_curr (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:48
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:48
+joy_press (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:50
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:50
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:50
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:50
+load_palette (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:9
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:10
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:9
+mmc3_sel_shadow (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:36
+mus_duty0 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:151
+mus_duty1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:152
+mus_note0 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:148
+mus_note1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:149
+mus_note2 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:150
+mus_paused (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:155
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:155
+mus_ptr0 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:138
+mus_ptr1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:139
+mus_ptr2 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:140
+mus_ptr3 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:141
+mus_speed (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:136
+mus_tick (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:137
+mus_vol0 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:146
+mus_vol1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:147
+mus_wait0 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:142
+mus_wait1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:143
+mus_wait2 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:144
+mus_wait3 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:145
+next_rng (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+note_period_hi (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:10
+note_period_lo (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:10
+overworld_init (overworld.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:11
+overworld_update (overworld.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:11
+ow_msg_timer (kernel.o):
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:120
+ow_pulse_idx (kernel.o):
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:122
+ow_teleport_timer (kernel.o):
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:121
+ow_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:118
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:118
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:118
+ow_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:119
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:119
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:119
+pal_buf (kernel.o):
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:162
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:162
+pal_dirty (kernel.o):
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:45
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:45
+pl_anim_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:100
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:100
+pl_atk_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:98
+pl_cast_timer (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:99
+pl_facing (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:90
+pl_hp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:93
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:93
+pl_invuln (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:97
+pl_jump_hold (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:102
+pl_max_hp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:94
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:94
+pl_max_mp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:96
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:96
+pl_mp (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:95
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:95
+pl_on_ground (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:91
+pl_on_ladder (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:92
+pl_vx (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:88
+pl_vy (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:89
+pl_x (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:84
+pl_x_sub (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:85
+pl_y (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:86
+pl_y_sub (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:87
+ppu_off (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:9
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:10
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:9
+ppu_on (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:9
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:10
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:9
+prg1_bank (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:38
+ptr0 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:54
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:54
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:54
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:54
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:54
+ptr1 (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:55
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:55
+ptr2 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:56
+push_oam (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:9
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:10
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:9
+queue_str_xy (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:12
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:13
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:11
+room_exit_d (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:167
+room_exit_l (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:164
+room_exit_r (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:165
+room_exit_u (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:166
+room_flags (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:169
+room_grid (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:163
+room_id (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:105
+row_nt_hi (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:12
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:14
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:12
+row_nt_lo (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:12
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:13
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:14
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:12
+scroll_nt (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:33
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:33
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:33
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:33
+scroll_x (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:31
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:31
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:31
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:31
+scroll_y (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:32
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:32
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:32
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:32
+scrolls_mask_hi (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:79
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:79
+scrolls_mask_lo (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:78
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:78
+scrolls_total (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:77
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:77
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:77
+set_chr_r0 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:10
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:12
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_chr_r1 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:10
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:12
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_chr_r2 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:10
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:12
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_chr_r3 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\temple_ending.s:10
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:12
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_chr_r4 (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_chr_r5 (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\title.s:10
+set_prg1 (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:11
+sfx_active_noi (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:131
+sfx_active_sq1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:130
+sfx_ptr_noi (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:133
+sfx_ptr_sq1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:132
+sfx_table_hi (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:9
+sfx_table_lo (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:9
+sfx_timer_noi (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:135
+sfx_timer_sq1 (kernel.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:134
+song_table_hi (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:9
+song_table_lo (music_data.o):
+    audio.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\audio.s:9
+state_timer (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:72
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:72
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:72
+state_timer_hi (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:73
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:73
+sub_state (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:71
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:71
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:71
+temple_init (temple_ending.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:13
+temple_update (temple_ending.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:13
+title_flash (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:215
+title_init (title.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:10
+title_menu_sel (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:216
+title_reveal_row (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:214
+title_split_step (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:213
+title_sword_y (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:212
+title_update (title.o):
+    kernel.o                  E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\kernel.s:10
+tmp0 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:58
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:58
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:58
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:58
+tmp1 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:59
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:59
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:59
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:59
+tmp2 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:60
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:60
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:60
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:60
+tmp3 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:61
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:61
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:61
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:61
+tmp4 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:62
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:62
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:62
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:62
+tmp5 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:63
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:63
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:63
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:63
+tmp6 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:64
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:64
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:64
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:64
+tmp7 (kernel.o):
+    temple_ending.o           E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:65
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:65
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:65
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:65
+update_kitsune_hud_vram (kernel.o):
+    dungeon.o                 E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\dungeon.s:12
+    overworld.o               E:\AI programming\Commodore 64 programs\Twin Souls NES game\src\overworld.s:13
+vram_buf (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:161
+vram_len (kernel.o):
+    title.o                   E:\AI programming\Commodore 64 programs\Twin Souls NES game\src/ram.inc:44
+
