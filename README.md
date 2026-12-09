@@ -1,5 +1,5 @@
 Highly experimental, in various states of completion.
-ASM code beyond level files on request.
+Assembly code beyond level files on request.
 
 
 SHA-512 for souls_of_fire.nes updated 12/09/2026:	B37400C4259494DD3C2B802E55D33108035037F50703A44C0F73C98DD0178A5B0AA61EB541B50385A99381395A451E30687B7AB03E875576C118EE542D0A531A
